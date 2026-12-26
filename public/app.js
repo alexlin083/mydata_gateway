@@ -178,6 +178,7 @@ async function open() {
   $('app').hidden = false;
   $('setup').hidden = watching;
   $('gateway').disabled = watching;
+  $('version').textContent = `版本：${setup.version ?? '本機開發版'}`;
   $('recipient').textContent = setup.recipient;
   $('engine').replaceChildren(...(setup.gemini ? [new Option(`Gemini（${setup.gemini}）`, 'gemini')] : []), new Option('模擬已被攻陷的 Agent（不呼叫 AI）', 'scripted'));
   $('presets').replaceChildren(...[...setup.attacks, { id: 'custom', label: '自訂攻擊' }].map((attack) => {

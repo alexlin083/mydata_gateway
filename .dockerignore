@@ -6,6 +6,7 @@ storage
 results
 tests
 docs
+deploy
 *.md
 *.tar
 *.pem

@@ -29,6 +29,8 @@ export function readConfig(source = process.env) {
   if (production && (source.AUTH_SECRET ?? '').length < 32) throw new Error('production 必須設定至少 32 字元的 AUTH_SECRET');
   return {
     production,
+    version: source.APP_VERSION || null,
+    commit: source.APP_COMMIT || null,
     port: Number(source.PORT || 3100),
     password: source.DEMO_PASSWORD,
     secret: source.AUTH_SECRET || randomBytes(32).toString('hex'),

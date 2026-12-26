@@ -64,4 +64,4 @@ EVAL_OFFICIAL=yes npm run eval -- 5 gemini D
 - 授權欄位的內容仍會送到 Gemini API；真實個資上線前必須另外處理
 - 這是概念示範，沒有串接真正的 MyData
 
-部署到 Lightsail 見 [部署說明](docs/部署說明.md)
+部署到 Lightsail 使用 `./deploy/hd`，流程與 helpdesk_agent 一致，見 [部署說明](docs/部署說明.md)

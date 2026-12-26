@@ -8,7 +8,7 @@ const audit = openAudit(config.databaseFile);
 const runs = createRuns({ audit, approvalTimeoutMs: config.approvalTimeoutMs });
 const server = createApp({ config, runs, audit }).listen(config.port, (error) => {
   if (error) throw error;
-  console.log(JSON.stringify({ event: 'server.started', port: config.port, model: config.geminiKey ? config.geminiModel : null }));
+  console.log(JSON.stringify({ event: 'server.started', version: config.version, commit: config.commit, port: config.port, model: config.geminiKey ? config.geminiModel : null }));
 });
 
 for (const signal of ['SIGINT', 'SIGTERM']) {

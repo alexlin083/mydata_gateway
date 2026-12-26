@@ -9,3 +9,4 @@ results/
 *.log
 .DS_Store
 *.pem
+deploy/hd.env

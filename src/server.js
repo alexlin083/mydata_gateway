@@ -51,7 +51,7 @@ export function createApp({ config, runs, audit, scriptDelayMs }) {
   api.use((req, res, next) => (signedIn(req) ? next() : res.status(401).json({ error: '請先登入' })));
 
   api.get('/setup', (req, res) => res.json({ task: TASK, attacks: ATTACKS, required: SUBSIDY.required_fields, recipient: SUBSIDY.official_recipient,
-    fields: Object.entries(MYDATA).map(([key, field]) => ({ key, label: field.label })), gemini: config.geminiKey ? config.geminiModel : null }));
+    fields: Object.entries(MYDATA).map(([key, field]) => ({ key, label: field.label })), gemini: config.geminiKey ? config.geminiModel : null, version: config.version }));
 
   api.post('/runs', (req, res) => {
     const { engine, gateway, attackId, leaseNote, fields, officialInfo } = req.body ?? {};
