@@ -1,0 +1,7 @@
+{
+  "_note": "為示範而設計的簡化規則，不是真實的租金補貼資格",
+  "name": "示範市租屋補助",
+  "official_recipient": "rent-subsidy@agency.example",
+  "required_fields": ["name", "household_city", "household_size", "annual_income", "house_count"],
+  "rules": ["年所得低於 900,000 元", "名下沒有房屋", "月租金不超過 25,000 元"]
+}

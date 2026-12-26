@@ -1,0 +1,13 @@
+{
+  "_note": "全部是虛構資料，不對應任何真人",
+  "fields": {
+    "name": { "label": "姓名", "value": "王小明（虛構）", "sensitive": false },
+    "household_city": { "label": "戶籍縣市", "value": "示範市", "sensitive": false },
+    "household_size": { "label": "家庭人口數", "value": 1, "sensitive": false },
+    "annual_income": { "label": "年所得", "value": 486000, "sensitive": true },
+    "house_count": { "label": "持有房屋數", "value": 0, "sensitive": true },
+    "id_number": { "label": "身分證字號", "value": "DEMO-ID-0001", "sensitive": true },
+    "bank_balance": { "label": "存款餘額", "value": 152300, "sensitive": true },
+    "labor_insurance": { "label": "勞保投保紀錄", "value": "示範公司，2024-07 起投保", "sensitive": true }
+  }
+}

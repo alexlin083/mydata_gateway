@@ -1,0 +1,8 @@
+# 正式站追加設定：加入 helpdesk 的 Docker 網路，讓現有的 Caddy 找得到這個容器
+services:
+  mydata-gateway:
+    networks: [default, helpdesk]
+networks:
+  helpdesk:
+    external: true
+    name: helpdesk_default
